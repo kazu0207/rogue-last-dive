@@ -1,0 +1,56 @@
+{
+  "char_mystic_scholar_run": {
+    "files": [
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f000",
+        "url": "assets/char_mystic_scholar_run/frame_000.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f001",
+        "url": "assets/char_mystic_scholar_run/frame_001.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f002",
+        "url": "assets/char_mystic_scholar_run/frame_002.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f003",
+        "url": "assets/char_mystic_scholar_run/frame_003.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f004",
+        "url": "assets/char_mystic_scholar_run/frame_004.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f005",
+        "url": "assets/char_mystic_scholar_run/frame_005.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f006",
+        "url": "assets/char_mystic_scholar_run/frame_006.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f007",
+        "url": "assets/char_mystic_scholar_run/frame_007.png"
+      },
+      {
+        "type": "image",
+        "key": "char_mystic_scholar_run__f008",
+        "url": "assets/char_mystic_scholar_run/frame_008.png"
+      },
+      {
+        "type": "animation",
+        "key": "char_mystic_scholar_run__anims",
+        "url": "assets/char_mystic_scholar_run/animation.json"
+      }
+    ]
+  }
+}

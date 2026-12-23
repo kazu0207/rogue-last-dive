@@ -1,0 +1,51 @@
+{
+  "player_hurt": {
+    "files": [
+      {
+        "type": "image",
+        "key": "player_hurt__f000",
+        "url": "assets/player_hurt/frame_000.png"
+      },
+      {
+        "type": "image",
+        "key": "player_hurt__f001",
+        "url": "assets/player_hurt/frame_001.png"
+      },
+      {
+        "type": "image",
+        "key": "player_hurt__f002",
+        "url": "assets/player_hurt/frame_002.png"
+      },
+      {
+        "type": "image",
+        "key": "player_hurt__f003",
+        "url": "assets/player_hurt/frame_003.png"
+      },
+      {
+        "type": "image",
+        "key": "player_hurt__f004",
+        "url": "assets/player_hurt/frame_004.png"
+      },
+      {
+        "type": "image",
+        "key": "player_hurt__f005",
+        "url": "assets/player_hurt/frame_005.png"
+      },
+      {
+        "type": "image",
+        "key": "player_hurt__f006",
+        "url": "assets/player_hurt/frame_006.png"
+      },
+      {
+        "type": "image",
+        "key": "player_hurt__f007",
+        "url": "assets/player_hurt/frame_007.png"
+      },
+      {
+        "type": "animation",
+        "key": "player_hurt__anims",
+        "url": "assets/player_hurt/animation.json"
+      }
+    ]
+  }
+}
